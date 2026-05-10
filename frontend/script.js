@@ -213,7 +213,7 @@ function renderExpenses() {
         </div>
       </div>
       <div class="expense-actions">
-        <div class="expense-amount">$${amountStr}</div>
+        <div class="expense-amount">₹${amountStr}</div>
         <button class="btn-delete" onclick="deleteExpense('${expense._id}')" title="Delete Expense">
           <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <path d="M3 6h18"></path>
@@ -233,7 +233,7 @@ function renderExpenses() {
  */
 function updateTotal() {
   const total = expenses.reduce((sum, expense) => sum + expense.amount, 0);
-  totalAmountDisplay.textContent = total.toFixed(2);
+  totalAmountDisplay.textContent = '₹' + total.toFixed(2);
 }
 
 /**
